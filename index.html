@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BeatBot - Create Your Rhythms</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>BeatBot</h1>
+      <p class="subtitle">Create your own beats and rhythms with this interactive sequencer</p>
+    </header>
+
+    <div class="controls">
+      <button id="playBtn">▶ Play</button>
+      <button id="stopBtn">⏹ Stop</button>
+      <button id="clearBtn">🗑 Clear</button>
+    </div>
+
+    <div class="bpm-control">
+      <label for="bpm">BPM:</label>
+      <input type="number" id="bpm" min="60" max="200" value="120">
+    </div>
+
+    <div class="sequencer">
+      <div class="track">
+        <div class="track-name">Kick</div>
+        <div class="steps" id="kick-steps"></div>
+      </div>
+      <div class="track">
+        <div class="track-name">Snare</div>
+        <div class="steps" id="snare-steps"></div>
+      </div>
+      <div class="track">
+        <div class="track-name">Hi-Hat</div>
+        <div class="steps" id="hihat-steps"></div>
+      </div>
+      <div class="track">
+        <div class="track-name">Clap</div>
+        <div class="steps" id="clap-steps"></div>
+      </div>
+    </div>
+
+    <div class="visualizer" id="visualizer"></div>
+
+    <footer>
+      <p>BeatBot Sequencer | Create your own rhythms and beats</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
